@@ -1,5 +1,8 @@
 # Release Notes for Unzer Payment Plugin for OXID eShop 6
 
+## [1.1.1]
+- Fix composer internal OXID version dependency
+
 ## [1.1.0]
 - Express Checkout for PayPal, Google Pay and Apple Pay on the Cart Page
 - Backend Setting to Allow or Block Saved Payment Details for Registered Customers
